@@ -25,14 +25,14 @@ import showcase_8 from '../../public/assets/img/webgl/webgl-8.jpg';
 import showcase_9 from '../../public/assets/img/webgl/webgl-9.jpg';
 import showcase_10 from '../../public/assets/img/webgl/webgl-10.jpg';
 
-// Skew slider images
-import skewImage1 from '../../public/assets/img/slider-img/skew-1.jpg';
-import skewImage2 from '../../public/assets/img/slider-img/skew-2.jpg';
-import skewImage3 from '../../public/assets/img/slider-img/skew-3.jpg';
-import skewImage4 from '../../public/assets/img/slider-img/skew-4.jpg';
-import skewImage5 from '../../public/assets/img/slider-img/skew-5.jpg';
-import skewImage6 from '../../public/assets/img/slider-img/skew-6.jpg';
-import skewImage7 from '../../public/assets/img/slider-img/skew-7.jpg';
+// Skew slider images (use public URLs to avoid bundler image processing in dev)
+const skewImage1 = '/assets/img/slider-img/skew-1.jpg';
+const skewImage2 = '/assets/img/slider-img/skew-2.jpg';
+const skewImage3 = '/assets/img/slider-img/skew-3.jpg';
+const skewImage4 = '/assets/img/slider-img/skew-4.jpg';
+const skewImage5 = '/assets/img/slider-img/skew-5.jpg';
+const skewImage6 = '/assets/img/slider-img/skew-6.jpg';
+const skewImage7 = '/assets/img/slider-img/skew-7.jpg';
 
 // portfolio wrapper slider images
 import port_sm_1 from "../../public/assets/img/portfolio/wrapper-slider/wrapper-sm-1.jpg";
@@ -127,7 +127,7 @@ export const portfolioWebglSlides = [
     { id: 1, active: false, title: "Personal Care" },
     { id: 2, active: false, title: "Home Care" },
     { id: 3, active: false, title: "Food & Beverage" },
-    { id: 4, active: false, title: "Chemicals & Lubricants" },
+    { id: 4, active: false, title: "Chemicals& Lubricants" },
     { id: 5, active: false, title: "Cargo & Logistics" },
     { id: 6, active: false, title: "Promotional Labels" },
     { id: 7, active: false, title: "Holographic Labels" },

@@ -34,7 +34,7 @@ const teamMembersData: TeamMember[] = [
   },
   {
     id: 4,
-    name: "Chemicals & Lubricants",
+    name: "Chemicals& Lubricants",
     position: "High-strength labels that withstand harsh environments.",
     image: team4,
     link: "/gallery",

@@ -40,13 +40,13 @@ const DesignStudioFooter = () => {
                         </div>
                         <div className="des-footer-bottom d-flex align-items-center justify-content-between">
                             <span>
-                                Powered by <span style={{ color: '#ff7a18' }}>Al Namariq</span>
+                                Powered by <span style={{ color: '#ff7a18' }}>ARK</span>
                             </span>
                             <div className="des-footer-bottom-social text-center">
                                 <Link href="#">Twitter</Link>
                                 <Link href="#">Instagram</Link>
-                                <Link href="#">Behance</Link>
-                                <Link href="#">Dribbble</Link>
+                                <Link href="#">FaceBook</Link>
+                                <Link href="#">WhatApp</Link>
                             </div>
                             <span>© {getCurrentYear()} A R K All Rights Reserved.</span>
                         </div>

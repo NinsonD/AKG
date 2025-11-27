@@ -28,33 +28,34 @@ const PortfolioCreativeSkewSlider = () => {
 
                     {/* Slider container */}
                     <div className="skew-slider-wrap" ref={sliderRef}>
-                        {skewSliderData.map((slide, index) => (
-                            <div key={index} className="skew-slider-item slide">
-                                <div
-                                    className="slide__img"
-                                    style={{ backgroundImage: `url(${slide.image.src})` }}
-                                ></div>
-                                <div className="skew-slider-content">
-                                    <span>{slide.category}</span>
-                                    <h4>
-                                        <Link href="/portfolio-details-modern-light">
-                                            {slide.title[0]}<br />
-                                            {slide.isSpanInTitle ? (
-                                                <span>{slide.title[1]}</span>
+                        {skewSliderData.map((slide, index) => {
+                            const imgSrc = typeof (slide as any).image === 'string' ? (slide as any).image : (slide as any).image?.src ?? '';
+                            return (
+                                <div key={index} className="skew-slider-item slide">
+                                    <div
+                                        className="slide__img"
+                                        style={{ backgroundImage: `url(${imgSrc})` }}
+                                    ></div>
+                                    <div className="skew-slider-content">
+                                        <span>{(slide as any).category}</span>
+                                        <h4>
+                                            {(slide as any).title[0]}<br />
+                                            {(slide as any).isSpanInTitle ? (
+                                                <span>{(slide as any).title[1]}</span>
                                             ) : (
-                                                slide.title[1]
+                                                (slide as any).title[1]
                                             )}
-                                        </Link>
-                                    </h4>
+                                        </h4>
+                                    </div>
                                 </div>
-                            </div>
-                        ))}
+                            );
+                        })}
                     </div>
 
                     {/* Fixed position controls (won't be affected by slide animations) */}
                     <div className="skew-slider-controls">
                         <div className="tp-portfolio-slider__copyright">
-                            <p>Need custom labels? <Link href="/contact-us-light">Get in Touch.</Link></p>
+                            <p>Need custom labels? <Link href="/contact">Get in Touch.</Link></p>
                         </div>
 
                         <div className="tp-portfolio-slider__social">

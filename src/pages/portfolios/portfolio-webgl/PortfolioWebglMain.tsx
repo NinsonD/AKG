@@ -75,11 +75,9 @@ const PortfolioWebglMain = () => {
                                                                 <span className="port-showcase-slider-subtitle">
                                                                     <span>[ {item.categories.join(", ")} ]</span>
                                                                 </span>
-                                                                <Link href={item.link}>
-                                                                    <h4 className="port-showcase-slider-title">
-                                                                        <span>{item.title}</span>
-                                                                    </h4>
-                                                                </Link>
+                                                                <h4 className="port-showcase-slider-title">
+                                                                    <span>{item.title}</span>
+                                                                </h4>
                                                             </div>
                                                         </div>
                                                     </div>

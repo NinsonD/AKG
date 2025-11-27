@@ -26,8 +26,7 @@ const AboutModernSuccess: React.FC<IAboutModernSuccess> = ({ bgColor = "#1B1B1D"
                                         <div className="crp-about-us-item-icon">
                                             <span><CrpIcon /></span>
                                         </div>
-                                        <h4 className="crp-about-us-item-title text-black">In-house Artwork<br />
-and Plate Processing</h4>
+                                        <h4 className="crp-about-us-item-title">In-house Artwork<br />and Plate Processing</h4>
                                         <div className="crp-about-us-item-btn-box">
                                             <span>UAE Based</span>
                                             <Link href="#"><span>Learn More <ArrowSvg /></span></Link>
@@ -50,7 +49,7 @@ and Plate Processing</h4>
                                             muted
                                             autoPlay
                                             playsInline
-                                            src="/assets/img/about-us/about-us-3.mp4"
+                                            src="/assets/img/about-us/about-us-3.mov"
                                         />
                                     </div>
                                 </div>
